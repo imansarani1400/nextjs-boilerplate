@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "safe-api-dojo"
+version = "0.1.0"
+description = "An offline, safe terminal dojo for learning API security controls"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Iman Sarani" }]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Education",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Education",
+  "Topic :: Security",
+]
+dependencies = []
+
+[project.scripts]
+safe-api-dojo = "safe_api_dojo.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["safe_api_dojo*"]
