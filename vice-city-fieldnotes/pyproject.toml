@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vice-city-fieldnotes"
+version = "0.1.0"
+description = "A local, spoiler-aware playthrough journal for GTA VI fans"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Iman Sarani" }]
+dependencies = []
+
+[project.scripts]
+vice-notes = "vice_city_fieldnotes.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["vice_city_fieldnotes*"]
